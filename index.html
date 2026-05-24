@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pokedex Search</title>
+
+  <!-- Font Awesome -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Navigation -->
+  <div class="navigation">
+    <img src="https://www.my-pokedex.com/icons/logo.svg" alt="logo">
+
+    <div class="search">
+      <input type="text" class="searchTerm" placeholder="Search your Pokémon">
+      <button class="searchButton">
+        <i class="fa fa-search"></i>
+      </button>
+    </div>
+  </div>
+
+<!--BOXES-->
+
+<div class="services-box">
+    <div class="service">
+      <div class="flip-box">
+        <div class="flip-box-inner">
+          <div class="flip-box-front">
+            <img id="ash" src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/1ea08e12-847b-4c43-8433-ff86b833fd7b/dfluu07-fd4ae5fc-c7da-4215-9bf5-23220cb0a38b.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiJcL2ZcLzFlYTA4ZTEyLTg0N2ItNGM0My04NDMzLWZmODZiODMzZmQ3YlwvZGZsdXUwNy1mZDRhZTVmYy1jN2RhLTQyMTUtOWJmNS0yMzIyMGNiMGEzOGIucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.-MVWVMQ4VvJHQknL0vPQ50J1w-TjC5zSJHRy-PAAW5U">
+          </div>
+          <div class="flip-box-back">
+            <p>Hey! I'm Ash Ketchum from Pallet Town. My dream is to become a Pokemon Master and with Pikachu by my side, I never give up - no matter how tough the battle gets!</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="service">
+      <div class="flip-box">
+        <div class="flip-box-inner">
+          <div class="flip-box-front">
+            <img id="misti" src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/1ea08e12-847b-4c43-8433-ff86b833fd7b/dfmdsla-7b68afa6-bdef-4372-818c-8713cc4dc402.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiJcL2ZcLzFlYTA4ZTEyLTg0N2ItNGM0My04NDMzLWZmODZiODMzZmQ3YlwvZGZtZHNsYS03YjY4YWZhNi1iZGVmLTQzNzItODE4Yy04NzEzY2M0ZGM0MDIucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.kyGPkoZ87V9cszIlse6F61zj4X36f_o_Wd_5v69OWGM">
+          </div>
+          <div class="flip-box-back">
+            <p>I'm Misty, the Water Pokemon expert from Cerulean city. I might have a short temper, but I love my pokemon deeply - and I wont let anyone underestimate water types!</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="service">
+      <div class="flip-box">
+        <div class="flip-box-inner">
+          <div class="flip-box-front">
+            <img id="brock" src="http://vignette2.wikia.nocookie.net/doblaje/images/b/bb/Brock_OS.png/revision/latest?cb=20161002060945&path-prefix=es">
+    
+          </div>
+          <div class="flip-box-back">
+            <p>"My name's Brock. I'm a pokemon breeder who loves taking care of both people and Pokemon. I'm calm, reliable and always ready with good advice and a good meal on our journey." </p>
+          </div>
+        </div>
+      </div>
+      </div>
+      </div>
+
+      <div class="hidden" id="pokemon-result"></div>
+
+<div class="pokeball"></div>
+
+    
+<script src="script.js"></script>
+</body>
+</html>

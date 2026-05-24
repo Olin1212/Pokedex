@@ -1,0 +1,186 @@
+@import url(https://fonts.googleapis.com/css?family=Open+Sans);
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #f2f2f2;
+  font-family: "Open Sans", sans-serif;
+}
+
+.search {
+  width: 100%;
+  margin: 20px auto;
+  display: flex;
+  justify-content: center;
+}
+
+.searchTerm {
+  width: 50%;
+  border: 3px solid black;
+  border-right: none;
+  padding: 5px;
+  height: 20px;
+  border-radius: 5px 0 0 5px;
+  outline: none;
+  color: #9dbfaf;
+}
+
+.searchTerm:focus {
+  color: black;
+}
+
+.searchButton {
+  width: 40px;
+  height: 36px;
+  border: 1px solid black;
+  background: black;
+  text-align: center;
+  color: #fff;
+  border-radius: 0 5px 5px 0;
+  cursor: pointer;
+  font-size: 20px;
+}
+
+/*Resize the wrap to see the search bar change!*/
+.navigation {
+padding: 45px;
+ padding-top: 0px;
+ background-color: red;
+}
+
+img{
+    display: block;
+    width: 100px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 15px;
+}
+
+
+
+
+
+
+.services-box
+{
+    margin-top: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.service
+{
+  margin: 8px;
+}
+
+.flip-box {
+  background-color: transparent;
+  width: 300px;
+  height: 200px;
+  border: 1px solid #f1f1f1;  
+  border-radius: 10px;
+  perspective: 1000px;
+}
+
+.flip-box-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  text-align: center;
+  transition: transform 0.8s;
+  transform-style: preserve-3d;
+  
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.flip-box:hover .flip-box-inner {
+  transform: rotateY(180deg);
+}
+
+.flip-box-front, .flip-box-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+  
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.flip-box-front {
+  background-color: #e73434;
+  color: black;
+  border-radius: 10px;
+}
+
+.flip-box-inner img
+{
+  height: 200px;
+  width: 70px;
+  
+}
+
+.flip-box-back {
+  background-color: #ffffff;
+  color: #c21010;
+  transform: rotateY(180deg);
+  border-radius: 10px;
+  padding: 16px;
+}
+
+.hidden{
+    display: none;
+}
+
+
+
+#pokemon-result {
+  margin: 20px auto;
+  text-align: center;
+}
+
+.pokemon-card {
+  display: inline-block;
+  background-color: #f8f8f8;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px #ccc;
+}
+.pokemon-card img {
+  width: 150px;
+  height: 150px;
+}
+
+
+/* Pokéball container */
+.pokeball {
+  position: absolute;       /* float above the page */
+  bottom: 20px;             /* distance from bottom */
+  left: -60px;              /* start off-screen */
+  width: 50px;
+  height: 50px;
+  background: url('https://upload.wikimedia.org/wikipedia/commons/5/53/Pok%C3%A9_Ball_icon.svg') no-repeat center/contain;
+  animation: roll 7s linear;
+}
+
+/* Keyframes for rolling animation */
+@keyframes roll {
+  0% {
+    left: -60px;
+    transform: rotate(0deg);
+  }
+  100% {
+    left: 100%;     /* move across the screen */
+    transform: rotate(360deg);
+  }
+}
